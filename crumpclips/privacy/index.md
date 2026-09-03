@@ -1,6 +1,6 @@
 # Crumpet Clips — Privacy Policy
 
-**Last updated:** 2025-12-17
+**Last updated:** 2026-09-03
 
 This Privacy Policy explains how Crumpet Clips (“Crumpet Clips”, “we”, “us”, “our”) collects, uses, shares, and protects information when you use our service, including any related websites, applications, and APIs (collectively, the “Service”).
 
@@ -10,7 +10,7 @@ If you do not agree with this Privacy Policy, do not use the Service.
 
 ## 1) Summary (plain language)
 
-- We store the identifiers needed to run the Service (like your Discord ID and linked platform identifiers).
+- We store the account and platform identifiers needed to run the Service, such as your email address, Discord ID, and linked platform identifiers.
 - If you choose to link third-party platforms (e.g., YouTube/TikTok), we store tokens necessary to access the permissions you granted.
 - If you verify an Instagram account, we store the Instagram username and a temporary verification code, and we check for that code on your profile.
 - We use third-party APIs/services to provide the Service. Those services may process data under their own policies.
@@ -22,6 +22,7 @@ If you do not agree with this Privacy Policy, do not use the Service.
 
 ### 2.1 Information you provide directly
 Depending on how you use the Service, you may provide:
+- **Website account information**, including your name, email address, and password. Passwords are stored as non-readable hashes.
 - **Discord identifiers** (e.g., `discord_id`) to associate data with your bot/user.
 - **Platform identifiers** such as:
   - YouTube channel ID
@@ -55,7 +56,7 @@ These tokens are used only to provide features you request (e.g., retrieving ana
 ## 3) How we use your information
 
 We use information to:
-- create and manage your Service account association (e.g., by Discord ID)
+- create, authenticate, and manage your website or Discord account association
 - link and manage platform connections you authorize
 - retrieve and display clip analytics and metrics
 - verify account ownership (e.g., Instagram bio verification)
@@ -109,7 +110,7 @@ Depending on your location and applicable laws, you may have rights to:
 
 Practical actions:
 - **Unlink a platform** via the Service/bot integration where supported.
-- **Request deletion** by contacting the operator (see Contact section). Provide the Discord ID and/or user identifier so we can locate your data.
+- **Request deletion** by contacting the operator (see Contact section). Provide your account email, Discord ID, and/or user identifier so we can locate your data.
 
 ---
 
